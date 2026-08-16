@@ -65,16 +65,6 @@ Ayrıntılı kurulum için [Kurulum rehberini](docs/KURULUM.md), içerik girişi
 
 Tarayıcı eklentisi normal tema kullanımı için zorunlu değildir. Doğrudan MP4/WebM, HLS ve güvenli iframe kaynakları eklentisiz çalışır.
 
-## Kaynaktan paketleme
-
-Windows PowerShell’de proje kökünden çalıştırın:
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build-packages.ps1
-```
-
-Betik yedi dağıtım paketini atomik biçimde `dist/` klasörüne üretir ve `SHA256SUMS.txt` dosyasını yeniler. Tema, Core ve tarayıcı eklentisi paketlerini kısmi değil, birlikte doğrular.
-
 ## Belgeler
 
 ### Kullanıcı ve yönetici rehberleri
