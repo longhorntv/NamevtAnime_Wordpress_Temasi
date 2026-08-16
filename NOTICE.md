@@ -13,7 +13,7 @@ GPL kapsamında kaynak kodu kullanabilir, inceleyebilir, değiştirebilir ve yen
 > Namevt Anime — ilk olarak Namevt tarafından geliştirilmiştir.  
 > <https://namevt.com/>
 
-Bu bildirim standart GPL koşullarına ek bir görünür site-footer bağlantısı, reklam veya yazılım çıktısında atıf zorunluluğu getirmez. Böyle bir görünür kredi şartı isteniyorsa, yayımdan önce ayrı hukuki değerlendirme yapılmalıdır.
+Bu bildirim standart GPL koşullarına ek bir görünür site-footer bağlantısı, reklam veya yazılım çıktısında atıf zorunluluğu getirmez.
 
 ## Üçüncü taraf bileşenler
 
