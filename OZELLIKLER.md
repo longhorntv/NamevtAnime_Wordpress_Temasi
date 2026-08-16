@@ -423,7 +423,7 @@ Yalnız yayınlama hakkınız ve sağlayıcı izniniz bulunan içerikte kullanı
 
 Güncel paketler yerel WordPress 7.0.4 üzerinde PHP 7.4.33 ve 8.3.32 ile kurulmuş ve test edilmiştir. Bununla birlikte canlı 1.4.2 üretim kurulumu, gerçek mağaza imzalı premium oynatım, gerçek hCaptcha anahtarları, gerçek SMTP, Safari/iOS ve üretim CDN/WAF koşulları ayrıca doğrulanmalıdır.
 
-Kaynak deponun kökünde ayrıca `docs/KURULUM.md`, `docs/YONETIM-KULLANIM.md`, `docs/ICERIK-EKLEME.md`, `docs/VIDEO-KAYNAKLARI.md`, `docs/TEST-SONUCLARI.md`, `docs/DOGRULANAMAYANLAR.md` ve `docs/ACIK-KAYNAK-VE-LISANSLAR.md` bulunur. Bu teknik depo belgeleri WordPress tema ZIP’ine tekrar kopyalanmaz; kurulabilir pakette bağımsız kullanım rehberi olarak bu `OZELLIKLER.md` dosyası yer alır.
+Kaynak deponun kökünde ayrıca `docs/KURULUM.md`, `docs/YONETIM-KULLANIM.md`, `docs/ICERIK-EKLEME.md`, `docs/VIDEO-KAYNAKLARI.md` ve `docs/ACIK-KAYNAK-VE-LISANSLAR.md` bulunur. Bu teknik depo belgeleri WordPress tema ZIP’ine tekrar kopyalanmaz; kurulabilir pakette bağımsız kullanım rehberi olarak bu `OZELLIKLER.md` dosyası yer alır.
 
 ## Lisans ve atıf
 
