@@ -1,0 +1,15 @@
+body {
+	font-family: "Fira Sans", Inter, system-ui, sans-serif;
+	color: #333;
+	line-height: 1.7;
+}
+
+.editor-styles-wrapper {
+	max-width: 900px;
+	margin-inline: auto;
+}
+
+.editor-styles-wrapper a {
+	color: #b96f08;
+}
+

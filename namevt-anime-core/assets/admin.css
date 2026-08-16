@@ -1,0 +1,186 @@
+.nva-admin-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 4px 20px;
+}
+
+.nva-admin-field label,
+.nva-source-row label {
+	display: grid;
+	gap: 6px;
+}
+
+.nva-admin-field input,
+.nva-admin-field select,
+.nva-source-row input,
+.nva-source-row select {
+	width: 100%;
+}
+
+.nva-admin-field .nva-admin-checkbox {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.nva-admin-field .nva-admin-checkbox input[type="checkbox"] {
+	flex: 0 0 auto;
+	width: auto;
+	margin: 0;
+}
+
+.nva-admin-field--wide {
+	grid-column: 1 / -1;
+}
+
+.nva-media-preview img {
+	display: block;
+	max-width: 360px;
+	height: auto;
+	margin-top: 10px;
+	border-radius: 4px;
+}
+
+.nva-source-row {
+	padding: 12px;
+	margin-bottom: 10px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+}
+
+.nva-source-row__fields {
+	display: grid;
+	grid-template-columns: 1fr minmax(240px, 2fr) 160px 150px 170px auto;
+	gap: 12px;
+	align-items: end;
+}
+
+.nva-source-row__fields p {
+	margin: 0;
+}
+
+.nva-source-row__remove {
+	padding-bottom: 6px;
+}
+
+.nva-source-row__subtitles {
+	padding: 12px;
+	margin-top: 12px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.nva-contact-admin-message dl {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 12px 24px;
+}
+
+.nva-contact-admin-message dl > div {
+	padding: 12px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.nva-contact-admin-message dt {
+	margin-bottom: 5px;
+	color: #50575e;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.nva-contact-admin-message dd {
+	margin: 0;
+	font-size: 14px;
+}
+
+.nva-contact-admin-message__body {
+	padding-top: 16px;
+	margin-top: 18px;
+	border-top: 1px solid #dcdcde;
+}
+
+.nva-contact-admin-message__body p {
+	font-size: 15px;
+	line-height: 1.7;
+	white-space: normal;
+}
+
+.nva-source-row__subtitles-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.nva-subtitle-row {
+	display: grid;
+	grid-template-columns: 1fr 100px minmax(260px, 2fr) auto auto;
+	gap: 10px;
+	align-items: end;
+	padding-top: 10px;
+	margin-top: 10px;
+	border-top: 1px solid #e2e4e7;
+}
+
+.nva-subtitle-row label {
+	display: grid;
+	gap: 5px;
+}
+
+.nva-subtitle-row input {
+	width: 100%;
+}
+
+.nva-subtitle-row__file {
+	display: grid;
+	gap: 5px;
+}
+
+.nva-subtitle-row__file-controls {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+	min-height: 30px;
+}
+
+.nva-subtitle-row__filename {
+	min-width: 120px;
+	max-width: 320px;
+	overflow-wrap: anywhere;
+	color: #50575e;
+}
+
+.nva-subtitle-row__default {
+	display: flex;
+	grid-auto-flow: column;
+	align-items: center;
+	padding-bottom: 7px;
+}
+
+.nva-subtitle-row__default input {
+	width: auto;
+}
+
+@media (max-width: 1100px) {
+	.nva-source-row__fields,
+	.nva-subtitle-row {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 782px) {
+	.nva-admin-grid,
+	.nva-source-row__fields,
+	.nva-subtitle-row,
+	.nva-contact-admin-message dl {
+		grid-template-columns: 1fr;
+	}
+
+	.nva-admin-field--wide {
+		grid-column: auto;
+	}
+}

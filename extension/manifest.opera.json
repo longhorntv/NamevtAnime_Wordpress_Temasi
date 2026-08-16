@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "NamevtAnime Premium Sunucu Eklentisi",
+  "version": "1.2.5",
+  "description": "NamevtAnime'de seçilen premium sekmesi video kaynağını mevcut site oynatıcısında oynatmaya yardımcı olur.",
+  "icons": {
+    "16": "icon-16.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "host_permissions": [
+    "https://anime.namevt.com/*",
+    "https://www.dailymotion.com/*",
+    "https://cdndirector.dailymotion.com/*",
+    "https://*.dmcdn.net/*"
+  ],
+  "background": {
+    "service_worker": "background.opera.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://anime.namevt.com/*"
+      ],
+      "js": ["content_player.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

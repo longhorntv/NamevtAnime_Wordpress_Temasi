@@ -1,1 +1,0 @@
-# NamevtAnime_Wordpress_Temasi
