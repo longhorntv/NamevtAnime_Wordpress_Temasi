@@ -65,25 +65,9 @@ Ayrıntılı kurulum için [Kurulum rehberini](docs/KURULUM.md), içerik girişi
 
 Tarayıcı eklentisi normal tema kullanımı için zorunlu değildir. Doğrudan MP4/WebM, HLS ve güvenli iframe kaynakları eklentisiz çalışır.
 
-## Belgeler
+### Doğrulama
 
-### Kullanıcı ve yönetici rehberleri
-
-- [Tüm özellikler ve kullanım](namevt-anime/OZELLIKLER.md)
-- [Kurulum](docs/KURULUM.md)
-- [Yönetim kullanımı](docs/YONETIM-KULLANIM.md)
-- [İçerik ekleme](docs/ICERIK-EKLEME.md)
-- [Video kaynakları](docs/VIDEO-KAYNAKLARI.md)
-
-### Teknik ve doğrulama belgeleri
-
-- [Test sonuçları](docs/TEST-SONUCLARI.md)
-- [Doğrulanamayan noktalar](docs/DOGRULANAMAYANLAR.md)
-- [Güvenlik denetimi](docs/GUVENLIK-DENETIMI-2026-08-15.md)
-- [Açık kaynak bağımlılıklar](docs/ACIK-KAYNAK-VE-LISANSLAR.md)
-- [Referans ve özellik envanteri](docs/REFERANS-VE-OZELLIK-ENVANTERI.md)
-
-Güncel 1.4.2 paketleri yerel WordPress ve tarayıcı testlerinden geçmiştir; canlı üretim kurulumu, gerçek mağaza imzalı premium akışlar ve üretim CDN/WAF yapılandırması ayrıca doğrulanmalıdır. Ayrıntılı sınırlar için `DOGRULANAMAYANLAR.md` esas alınmalıdır.
+Güncel 1.4.2 paketleri yerel WordPress ve tarayıcı testlerinden geçmiştir; canlı üretim kurulumu, gerçek mağaza imzalı premium akışlar ve üretim CDN/WAF yapılandırması ayrıca doğrulanmalıdır.
 
 ## Lisans ve atıf
 
